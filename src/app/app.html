@@ -1,0 +1,15 @@
+<div class="container">
+  <div class="card">
+    <h1>Choose your move</h1>
+  <img src="assets/rock.png" width="120px" (click)="Myfun('rock')">
+  <img src="assets/paper.png" width="120px" (click)="Myfun('paper')">
+  <img src="assets/scissor.png" width="120px" (click)="Myfun('scissor')">
+  <h2>Computer has choosen:{{computer}}</h2>
+  <h2>{{result}}</h2>
+<div id="score">
+  <h3>User:{{user_score}}</h3>
+  <h3>Computer:{{computer_score}}</h3>
+</div>
+<button (click)="ResetGame()">Reset</button>
+  </div>
+</div>

@@ -1,0 +1,26 @@
+.container{
+    height: 100%;
+    width: 100%;
+    background-color: #93F9B9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card{
+    height:fit-content;
+    width: 500px;
+    background-color: rgb(2, 86, 86);
+
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 10px;
+}
+img{
+    cursor: pointer;
+}
+#score{
+    display: flex;
+    column-gap: 20px;
+}
